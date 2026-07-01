@@ -1,0 +1,19 @@
+# Binário compilado (gerado por `go build`)
+/contapalavras
+contapalavras
+
+# Artefatos de build/test do Go
+*.exe
+*.exe~
+*.test
+*.out
+*.prof
+
+# Cache/config de ferramentas locais
+.claude/
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+*~
